@@ -1,0 +1,10 @@
+{
+  "name": "Prachi Anand — Software Engineer, Full-Stack Developer & AI/ML Engineer",
+  "short_name": "Prachi Anand",
+  "description": "Portfolio of Prachi Anand, a software engineer, full-stack developer and AI/ML engineer building AI-powered applications.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#221b3d",
+  "theme_color": "#221b3d",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
